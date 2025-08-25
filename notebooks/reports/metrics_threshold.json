@@ -1,0 +1,17 @@
+{
+  "model": "logistic_regression",
+  "best_threshold": 0.4,
+  "precision_at_best": 0.5743243243243243,
+  "recall_at_best": 0.6818181818181818,
+  "f1_at_best": 0.6234718826405868,
+  "confusion_matrix_at_best": [
+    [
+      844,
+      189
+    ],
+    [
+      119,
+      255
+    ]
+  ]
+}
